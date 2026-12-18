@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-17T15:00:51+00:00",
+  "generated_at_utc": "2026-12-18T14:53:58+00:00",
   "paper_buy_count": 0,
   "signal_count": 0,
-  "quota_remaining": "356",
-  "quota_used": "144",
+  "quota_remaining": "347",
+  "quota_used": "153",
   "per_target": [
     {
       "name": "Tennis",
-      "polymarket_events": 310,
-      "match_winner_markets": 207,
-      "outcome_selections": 414,
-      "orderbooks_loaded": 414,
+      "polymarket_events": 320,
+      "match_winner_markets": 233,
+      "outcome_selections": 466,
+      "orderbooks_loaded": 466,
       "odds_keys": [],
       "odds_events": 0,
       "signals": 0,
@@ -36,13 +36,13 @@
       "odds_keys": [
         "mma_mixed_martial_arts"
       ],
-      "odds_events": 23,
+      "odds_events": 37,
       "signals": 0,
       "paper_buys": 0
     },
     {
       "name": "Fußball",
-      "polymarket_events": 62,
+      "polymarket_events": 85,
       "football_tag_ids": [
         1,
         100639,
@@ -57,9 +57,9 @@
         104350,
         104351
       ],
-      "match_winner_markets": 21,
-      "outcome_selections": 21,
-      "orderbooks_loaded": 21,
+      "match_winner_markets": 33,
+      "outcome_selections": 33,
+      "orderbooks_loaded": 33,
       "odds_keys": [
         "soccer_uefa_champs_league",
         "soccer_uefa_europa_league",
@@ -70,7 +70,7 @@
         "soccer_germany_bundesliga_women",
         "soccer_italy_serie_a"
       ],
-      "odds_events": 43,
+      "odds_events": 45,
       "signals": 0,
       "paper_buys": 0
     }
@@ -108,7 +108,7 @@
         "polymarket_token_id": "28772134021769448480890050853470465003359886493884515044197869235833764250028",
         "odds_api_sport_key": "mma_mixed_martial_arts",
         "odds_api_event_id": "e7490ebc80facb095f182d589a4c8490",
-        "last_settlement_check_utc": "2026-12-17T15:00:51+00:00",
+        "last_settlement_check_utc": "2026-12-18T14:53:57+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -145,7 +145,7 @@
         "polymarket_token_id": "31174485545012622680744632010357416264529839717800002111221218193628498921495",
         "odds_api_sport_key": "mma_mixed_martial_arts",
         "odds_api_event_id": "96dce0976c858e0da8478c1b12792f89",
-        "last_settlement_check_utc": "2026-12-17T15:00:51+00:00",
+        "last_settlement_check_utc": "2026-12-18T14:53:57+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -182,7 +182,7 @@
         "polymarket_token_id": "74249419294509337578938550222231721031658905490818512147870735309536874596934",
         "odds_api_sport_key": "mma_mixed_martial_arts",
         "odds_api_event_id": "469466ee687542df0de522b0bfc4641f",
-        "last_settlement_check_utc": "2026-12-17T15:00:51+00:00",
+        "last_settlement_check_utc": "2026-12-18T14:53:57+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -219,7 +219,7 @@
         "polymarket_token_id": "25424998924104584374454835252677444721089141605085817710351783693389666522505",
         "odds_api_sport_key": "tennis_wta_cincinnati_open",
         "odds_api_event_id": "7c271f715f70be9e5ab5a998c20ef9a8",
-        "last_settlement_check_utc": "2026-12-17T15:00:51+00:00",
+        "last_settlement_check_utc": "2026-12-18T14:53:58+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -256,7 +256,7 @@
         "polymarket_token_id": "11359980025708893746230142282528374208404737903693528684255829599839062104384",
         "odds_api_sport_key": "mma_mixed_martial_arts",
         "odds_api_event_id": "21b05997d2987720b8f0e79d765b4a1d",
-        "last_settlement_check_utc": "2026-12-17T15:00:51+00:00",
+        "last_settlement_check_utc": "2026-12-18T14:53:58+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -293,7 +293,7 @@
         "polymarket_token_id": "48577617416490379482719568257918863376959955181236274006246764999976374217567",
         "odds_api_sport_key": "mma_mixed_martial_arts",
         "odds_api_event_id": "1211c435f9212a6bf76568362585c7fd",
-        "last_settlement_check_utc": "2026-12-17T15:00:51+00:00",
+        "last_settlement_check_utc": "2026-12-18T14:53:58+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -330,7 +330,7 @@
         "polymarket_token_id": "60637426881516570666952072161339515254758156076198046886851747340251442588850",
         "odds_api_sport_key": "mma_mixed_martial_arts",
         "odds_api_event_id": "e21c50b4bf66587fcd47063550868725",
-        "last_settlement_check_utc": "2026-12-17T15:00:51+00:00",
+        "last_settlement_check_utc": "2026-12-18T14:53:58+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -367,7 +367,7 @@
         "polymarket_token_id": "966979831753683448377800752578705447005202127864611909917884245126269632768",
         "odds_api_sport_key": "soccer_italy_serie_a",
         "odds_api_event_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
-        "last_settlement_check_utc": "2026-12-17T15:00:51+00:00",
+        "last_settlement_check_utc": "2026-12-18T14:53:58+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -404,7 +404,7 @@
         "polymarket_token_id": "966979831753683448377800752578705447005202127864611909917884245126269632512",
         "odds_api_sport_key": "soccer_italy_serie_a",
         "odds_api_event_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
-        "last_settlement_check_utc": "2026-12-17T15:00:51+00:00",
+        "last_settlement_check_utc": "2026-12-18T14:53:58+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -441,7 +441,7 @@
         "polymarket_token_id": "995978576994422215979522049206299761579144903704803562433217771787190796288",
         "odds_api_sport_key": "soccer_italy_serie_a",
         "odds_api_event_id": "63ec986b44f57f7b3ac8236fcb1f5436",
-        "last_settlement_check_utc": "2026-12-17T15:00:51+00:00",
+        "last_settlement_check_utc": "2026-12-18T14:53:58+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -478,7 +478,7 @@
         "polymarket_token_id": "995978576994422215979522049206299761579144903704803562433217771787190796544",
         "odds_api_sport_key": "soccer_italy_serie_a",
         "odds_api_event_id": "63ec986b44f57f7b3ac8236fcb1f5436",
-        "last_settlement_check_utc": "2026-12-17T15:00:51+00:00",
+        "last_settlement_check_utc": "2026-12-18T14:53:58+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -515,7 +515,7 @@
         "polymarket_token_id": "1236509371955967729917708105807588644455419919479828484739814823905198080256",
         "odds_api_sport_key": "soccer_spain_la_liga",
         "odds_api_event_id": "b6df888a4e89e3e431437e7d5bc8c56b",
-        "last_settlement_check_utc": "2026-12-17T15:00:51+00:00",
+        "last_settlement_check_utc": "2026-12-18T14:53:58+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -552,7 +552,7 @@
         "polymarket_token_id": "1236509371955967729917708105807588644455419919479828484739814823905198080512",
         "odds_api_sport_key": "soccer_spain_la_liga",
         "odds_api_event_id": "b6df888a4e89e3e431437e7d5bc8c56b",
-        "last_settlement_check_utc": "2026-12-17T15:00:51+00:00",
+        "last_settlement_check_utc": "2026-12-18T14:53:58+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -2379,7 +2379,7 @@
     "open_risk": 32.5,
     "open_max_profit": 75.5094,
     "estimated_equity": 988.2366,
-    "last_updated_utc": "2026-12-17T15:00:51+00:00"
+    "last_updated_utc": "2026-12-18T14:53:58+00:00"
   },
   "best_signals": [],
   "signals": [],
