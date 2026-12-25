@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-24T15:37:12+00:00",
+  "generated_at_utc": "2026-12-25T15:38:27+00:00",
   "paper_buy_count": 0,
-  "signal_count": 0,
-  "quota_remaining": "293",
-  "quota_used": "207",
+  "signal_count": 9,
+  "quota_remaining": "284",
+  "quota_used": "216",
   "per_target": [
     {
       "name": "Tennis",
-      "polymarket_events": 59,
-      "match_winner_markets": 32,
-      "outcome_selections": 64,
-      "orderbooks_loaded": 64,
+      "polymarket_events": 212,
+      "match_winner_markets": 191,
+      "outcome_selections": 382,
+      "orderbooks_loaded": 382,
       "odds_keys": [],
       "odds_events": 0,
       "signals": 0,
@@ -42,7 +42,7 @@
     },
     {
       "name": "Fußball",
-      "polymarket_events": 44,
+      "polymarket_events": 97,
       "football_tag_ids": [
         1,
         100639,
@@ -57,9 +57,9 @@
         104350,
         104351
       ],
-      "match_winner_markets": 30,
-      "outcome_selections": 30,
-      "orderbooks_loaded": 30,
+      "match_winner_markets": 63,
+      "outcome_selections": 63,
+      "orderbooks_loaded": 63,
       "odds_keys": [
         "soccer_uefa_champs_league",
         "soccer_uefa_europa_league",
@@ -70,8 +70,8 @@
         "soccer_france_ligue_one",
         "soccer_australia_aleague"
       ],
-      "odds_events": 46,
-      "signals": 0,
+      "odds_events": 50,
+      "signals": 9,
       "paper_buys": 0
     }
   ],
@@ -108,7 +108,7 @@
         "polymarket_token_id": "28772134021769448480890050853470465003359886493884515044197869235833764250028",
         "odds_api_sport_key": "mma_mixed_martial_arts",
         "odds_api_event_id": "e7490ebc80facb095f182d589a4c8490",
-        "last_settlement_check_utc": "2026-12-24T15:37:11+00:00",
+        "last_settlement_check_utc": "2026-12-25T15:38:27+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -145,7 +145,7 @@
         "polymarket_token_id": "31174485545012622680744632010357416264529839717800002111221218193628498921495",
         "odds_api_sport_key": "mma_mixed_martial_arts",
         "odds_api_event_id": "96dce0976c858e0da8478c1b12792f89",
-        "last_settlement_check_utc": "2026-12-24T15:37:11+00:00",
+        "last_settlement_check_utc": "2026-12-25T15:38:27+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -182,7 +182,7 @@
         "polymarket_token_id": "74249419294509337578938550222231721031658905490818512147870735309536874596934",
         "odds_api_sport_key": "mma_mixed_martial_arts",
         "odds_api_event_id": "469466ee687542df0de522b0bfc4641f",
-        "last_settlement_check_utc": "2026-12-24T15:37:11+00:00",
+        "last_settlement_check_utc": "2026-12-25T15:38:27+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -219,7 +219,7 @@
         "polymarket_token_id": "25424998924104584374454835252677444721089141605085817710351783693389666522505",
         "odds_api_sport_key": "tennis_wta_cincinnati_open",
         "odds_api_event_id": "7c271f715f70be9e5ab5a998c20ef9a8",
-        "last_settlement_check_utc": "2026-12-24T15:37:11+00:00",
+        "last_settlement_check_utc": "2026-12-25T15:38:27+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -256,7 +256,7 @@
         "polymarket_token_id": "11359980025708893746230142282528374208404737903693528684255829599839062104384",
         "odds_api_sport_key": "mma_mixed_martial_arts",
         "odds_api_event_id": "21b05997d2987720b8f0e79d765b4a1d",
-        "last_settlement_check_utc": "2026-12-24T15:37:12+00:00",
+        "last_settlement_check_utc": "2026-12-25T15:38:27+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -293,7 +293,7 @@
         "polymarket_token_id": "48577617416490379482719568257918863376959955181236274006246764999976374217567",
         "odds_api_sport_key": "mma_mixed_martial_arts",
         "odds_api_event_id": "1211c435f9212a6bf76568362585c7fd",
-        "last_settlement_check_utc": "2026-12-24T15:37:12+00:00",
+        "last_settlement_check_utc": "2026-12-25T15:38:27+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -330,7 +330,7 @@
         "polymarket_token_id": "60637426881516570666952072161339515254758156076198046886851747340251442588850",
         "odds_api_sport_key": "mma_mixed_martial_arts",
         "odds_api_event_id": "e21c50b4bf66587fcd47063550868725",
-        "last_settlement_check_utc": "2026-12-24T15:37:12+00:00",
+        "last_settlement_check_utc": "2026-12-25T15:38:27+00:00",
         "settlement_check": {
           "resolved": false,
           "result": "OPEN",
@@ -2415,10 +2415,2280 @@
     "open_risk": 17.5,
     "open_max_profit": 15.4856,
     "estimated_equity": 982.1652,
-    "last_updated_utc": "2026-12-24T15:37:12+00:00"
+    "last_updated_utc": "2026-12-25T15:38:27+00:00"
   },
-  "best_signals": [],
-  "signals": [],
+  "best_signals": [
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "Torino FC vs. Venezia FC",
+      "kickoff_utc": "2027-01-02T14:00:00+00:00",
+      "selection": "Venezia FC",
+      "opponent": "Torino FC",
+      "outcome_index": 0,
+      "best_bid": 0.28,
+      "best_ask": 0.29,
+      "best_ask_size": 601.0,
+      "spread": 0.009999999999999953,
+      "fair_probability": 0.29398112916498365,
+      "conservative_probability": 0.27898112916498363,
+      "gross_edge": 0.0039811291649836655,
+      "net_edge": -0.011018870835016348,
+      "expected_roi": -0.03799610632764258,
+      "bookmaker_count": 20,
+      "match_score": 1.0,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_italy_serie_a",
+      "odds_api_event_id": "cfbcaad691a9bb0dd489b71b3e36af54",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616401",
+      "polymarket_market_id": "8036353",
+      "polymarket_token_id": "1242014656882321267791904286126674495170382486165123408155272154070703407616",
+      "bookmaker_details": [
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3021148036253776,
+          "fair_probability": 0.2918206468885507,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3225806451612903,
+          "fair_probability": 0.2960526315789474,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "marathonbet",
+          "title": "Marathon Bet",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3067484662576687,
+          "fair_probability": 0.293143914077436,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "Venezia FC",
+          "raw_probability": 0.2976190476190476,
+          "fair_probability": 0.29310004171148824,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3278688524590164,
+          "fair_probability": 0.29914620006324444,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3225806451612903,
+          "fair_probability": 0.29989827060020346,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3225806451612903,
+          "fair_probability": 0.29281278861418375,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "sport888",
+          "title": "888sport",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3225806451612903,
+          "fair_probability": 0.2960526315789474,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3125,
+          "fair_probability": 0.2948183442525313,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_fr",
+          "title": "Unibet (FR)",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3225806451612903,
+          "fair_probability": 0.28727830085395223,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "nordicbet",
+          "title": "Nordic Bet",
+          "selection": "Venezia FC",
+          "raw_probability": 0.30303030303030304,
+          "fair_probability": 0.2868217054263566,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betsson",
+          "title": "Betsson",
+          "selection": "Venezia FC",
+          "raw_probability": 0.30303030303030304,
+          "fair_probability": 0.2868217054263566,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "ACF Fiorentina vs. SS Lazio",
+      "kickoff_utc": "2027-01-02T14:00:00+00:00",
+      "selection": "ACF Fiorentina",
+      "opponent": "SS Lazio",
+      "outcome_index": 0,
+      "best_bid": 0.27,
+      "best_ask": 0.28,
+      "best_ask_size": 603.0,
+      "spread": 0.010000000000000009,
+      "fair_probability": 0.2831692090598044,
+      "conservative_probability": 0.2681692090598044,
+      "gross_edge": 0.00316920905980439,
+      "net_edge": -0.011830790940195623,
+      "expected_roi": -0.042252824786412936,
+      "bookmaker_count": 20,
+      "match_score": 0.8310897435897436,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_italy_serie_a",
+      "odds_api_event_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616400",
+      "polymarket_market_id": "8036348",
+      "polymarket_token_id": "1353151613625078690402276431129272991191720679197699956896833981450352066560",
+      "bookmaker_details": [
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.29673590504451036,
+          "fair_probability": 0.28607259510128313,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.3125,
+          "fair_probability": 0.2866242038216561,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "marathonbet",
+          "title": "Marathon Bet",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.30303030303030304,
+          "fair_probability": 0.2896902226524685,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.29411764705882354,
+          "fair_probability": 0.2895872906233811,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.31746031746031744,
+          "fair_probability": 0.28821995733586153,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.3125,
+          "fair_probability": 0.2881846575759884,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.3076923076923077,
+          "fair_probability": 0.2793335836676614,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "sport888",
+          "title": "888sport",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.3125,
+          "fair_probability": 0.2866242038216561,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.29411764705882354,
+          "fair_probability": 0.2781844802342606,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_fr",
+          "title": "Unibet (FR)",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.3125,
+          "fair_probability": 0.2756324900133156,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "nordicbet",
+          "title": "Nordic Bet",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.2857142857142857,
+          "fair_probability": 0.2701965065502183,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betsson",
+          "title": "Betsson",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.2857142857142857,
+          "fair_probability": 0.2710960582258413,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid",
+      "kickoff_utc": "2027-01-02T13:00:00+00:00",
+      "selection": "Rayo Vallecano de Madrid",
+      "opponent": "Club Atlético de Madrid",
+      "outcome_index": 0,
+      "best_bid": 0.19,
+      "best_ask": 0.21,
+      "best_ask_size": 2096.0,
+      "spread": 0.01999999999999999,
+      "fair_probability": 0.21126640676869649,
+      "conservative_probability": 0.1962664067686965,
+      "gross_edge": 0.001266406768696493,
+      "net_edge": -0.013733593231303493,
+      "expected_roi": -0.06539806300620711,
+      "bookmaker_count": 17,
+      "match_score": 0.8495215311004785,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_spain_la_liga",
+      "odds_api_event_id": "ff08e916069f446df13d7d0f27d89022",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616149",
+      "polymarket_market_id": "8034635",
+      "polymarket_token_id": "1216865871593103675426774088769977941934916585698119213950387602261129822208",
+      "bookmaker_details": [
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.22123893805309736,
+          "fair_probability": 0.21792897502708086,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_nl",
+          "title": "Unibet (NL)",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.2127659574468085,
+          "fair_probability": 0.2057474325964071,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.23809523809523808,
+          "fair_probability": 0.22123893805309736,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "pmu_fr",
+          "title": "PMU (FR)",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.23809523809523808,
+          "fair_probability": 0.21148118061196858,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.25,
+          "fair_probability": 0.22769177248217082,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.24390243902439027,
+          "fair_probability": 0.2261575846343331,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_se",
+          "title": "Unibet (SE)",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.2127659574468085,
+          "fair_probability": 0.2057474325964071,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.2127659574468085,
+          "fair_probability": 0.20042605538720035,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.23529411764705882,
+          "fair_probability": 0.21347814017567368,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.2188183807439825,
+          "fair_probability": 0.21062665254070068,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betfair_ex_eu",
+          "title": "Betfair",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.20833333333333334,
+          "fair_probability": 0.20416478044363964,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "coolbet",
+          "title": "Coolbet",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.2222222222222222,
+          "fair_probability": 0.21095890410958903,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "Torino FC vs. Venezia FC",
+      "kickoff_utc": "2027-01-02T14:00:00+00:00",
+      "selection": "Torino FC",
+      "opponent": "Venezia FC",
+      "outcome_index": 0,
+      "best_bid": 0.41,
+      "best_ask": 0.42,
+      "best_ask_size": 601.0,
+      "spread": 0.010000000000000009,
+      "fair_probability": 0.41551693554315416,
+      "conservative_probability": 0.40051693554315415,
+      "gross_edge": -0.00448306445684582,
+      "net_edge": -0.019483064456845833,
+      "expected_roi": -0.0463882487067758,
+      "bookmaker_count": 20,
+      "match_score": 1.0,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_italy_serie_a",
+      "odds_api_event_id": "cfbcaad691a9bb0dd489b71b3e36af54",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616401",
+      "polymarket_market_id": "8036351",
+      "polymarket_token_id": "1242014656882321267791904286126674495170382486165123408155272154070703407104",
+      "bookmaker_details": [
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "Torino FC",
+          "raw_probability": 0.4273504273504274,
+          "fair_probability": 0.41278903470132605,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "Torino FC",
+          "raw_probability": 0.4444444444444444,
+          "fair_probability": 0.4078947368421053,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "marathonbet",
+          "title": "Marathon Bet",
+          "selection": "Torino FC",
+          "raw_probability": 0.4347826086956522,
+          "fair_probability": 0.4154996347358441,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "Torino FC",
+          "raw_probability": 0.42194092827004215,
+          "fair_probability": 0.41553423635046427,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "Torino FC",
+          "raw_probability": 0.46511627906976744,
+          "fair_probability": 0.42437019078739324,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "Torino FC",
+          "raw_probability": 0.45454545454545453,
+          "fair_probability": 0.42258392675483214,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "Torino FC",
+          "raw_probability": 0.4694835680751174,
+          "fair_probability": 0.42615945760749746,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "sport888",
+          "title": "888sport",
+          "selection": "Torino FC",
+          "raw_probability": 0.4444444444444444,
+          "fair_probability": 0.4078947368421053,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "Torino FC",
+          "raw_probability": 0.4444444444444444,
+          "fair_probability": 0.41929720071471116,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_fr",
+          "title": "Unibet (FR)",
+          "selection": "Torino FC",
+          "raw_probability": 0.48780487804878053,
+          "fair_probability": 0.43442084519378144,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "nordicbet",
+          "title": "Nordic Bet",
+          "selection": "Torino FC",
+          "raw_probability": 0.4504504504504504,
+          "fair_probability": 0.4263565891472868,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betsson",
+          "title": "Betsson",
+          "selection": "Torino FC",
+          "raw_probability": 0.4504504504504504,
+          "fair_probability": 0.4263565891472868,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid",
+      "kickoff_utc": "2027-01-02T13:00:00+00:00",
+      "selection": "Draw",
+      "opponent": "Rayo Vallecano de Madrid",
+      "outcome_index": 0,
+      "best_bid": 0.23,
+      "best_ask": 0.25,
+      "best_ask_size": 2517.42,
+      "spread": 0.01999999999999999,
+      "fair_probability": 0.24481340081091474,
+      "conservative_probability": 0.22981340081091473,
+      "gross_edge": -0.005186599189085261,
+      "net_edge": -0.020186599189085275,
+      "expected_roi": -0.0807463967563411,
+      "bookmaker_count": 17,
+      "match_score": 0.8495215311004785,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_spain_la_liga",
+      "odds_api_event_id": "ff08e916069f446df13d7d0f27d89022",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616149",
+      "polymarket_market_id": "8034636",
+      "polymarket_token_id": "1216865871593103675426774088769977941934916585698119213950387602261129822464",
+      "bookmaker_details": [
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "Draw",
+          "raw_probability": 0.24449877750611249,
+          "fair_probability": 0.24084082325731185,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_nl",
+          "title": "Unibet (NL)",
+          "selection": "Draw",
+          "raw_probability": 0.2531645569620253,
+          "fair_probability": 0.24481340081091474,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "Draw",
+          "raw_probability": 0.26666666666666666,
+          "fair_probability": 0.24778761061946902,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "pmu_fr",
+          "title": "PMU (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.28169014084507044,
+          "fair_probability": 0.2502030869212023,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.2597402597402597,
+          "fair_probability": 0.23656288050095667,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "Draw",
+          "raw_probability": 0.2531645569620253,
+          "fair_probability": 0.23474584734196596,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_se",
+          "title": "Unibet (SE)",
+          "selection": "Draw",
+          "raw_probability": 0.2531645569620253,
+          "fair_probability": 0.24481340081091474,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "Draw",
+          "raw_probability": 0.25,
+          "fair_probability": 0.23550061507996042,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.2680965147453083,
+          "fair_probability": 0.2432391677604861,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "Draw",
+          "raw_probability": 0.25510204081632654,
+          "fair_probability": 0.2455519903344393,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betfair_ex_eu",
+          "title": "Betfair",
+          "selection": "Draw",
+          "raw_probability": 0.24390243902439027,
+          "fair_probability": 0.23902218198279765,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "coolbet",
+          "title": "Coolbet",
+          "selection": "Draw",
+          "raw_probability": 0.2597402597402597,
+          "fair_probability": 0.2465753424657534,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "ACF Fiorentina vs. SS Lazio",
+      "kickoff_utc": "2027-01-02T14:00:00+00:00",
+      "selection": "Draw",
+      "opponent": "ACF Fiorentina",
+      "outcome_index": 0,
+      "best_bid": 0.25,
+      "best_ask": 0.26,
+      "best_ask_size": 1529.04,
+      "spread": 0.010000000000000009,
+      "fair_probability": 0.2509385719765639,
+      "conservative_probability": 0.23593857197656387,
+      "gross_edge": -0.009061428023436124,
+      "net_edge": -0.024061428023436138,
+      "expected_roi": -0.09254395393629283,
+      "bookmaker_count": 20,
+      "match_score": 0.8310897435897436,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_italy_serie_a",
+      "odds_api_event_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616400",
+      "polymarket_market_id": "8036349",
+      "polymarket_token_id": "1353151613625078690402276431129272991191720679197699956896833981450352066816",
+      "bookmaker_details": [
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "Draw",
+          "raw_probability": 0.25510204081632654,
+          "fair_probability": 0.24593485854370514,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "Draw",
+          "raw_probability": 0.2777777777777778,
+          "fair_probability": 0.2547770700636943,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "marathonbet",
+          "title": "Marathon Bet",
+          "selection": "Draw",
+          "raw_probability": 0.2645502645502646,
+          "fair_probability": 0.25290416263310744,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "Draw",
+          "raw_probability": 0.25641025641025644,
+          "fair_probability": 0.2524607149024348,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.2631578947368421,
+          "fair_probability": 0.2389191751599905,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "Draw",
+          "raw_probability": 0.25641025641025644,
+          "fair_probability": 0.23645920621619562,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.27027027027027023,
+          "fair_probability": 0.24536058024862148,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "sport888",
+          "title": "888sport",
+          "selection": "Draw",
+          "raw_probability": 0.2777777777777778,
+          "fair_probability": 0.2547770700636943,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "Draw",
+          "raw_probability": 0.2631578947368421,
+          "fair_probability": 0.24890190336749632,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_fr",
+          "title": "Unibet (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.2777777777777778,
+          "fair_probability": 0.24500665778961384,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "nordicbet",
+          "title": "Nordic Bet",
+          "selection": "Draw",
+          "raw_probability": 0.26666666666666666,
+          "fair_probability": 0.2521834061135371,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betsson",
+          "title": "Betsson",
+          "selection": "Draw",
+          "raw_probability": 0.2631578947368421,
+          "fair_probability": 0.2496937378395907,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "ACF Fiorentina vs. SS Lazio",
+      "kickoff_utc": "2027-01-02T14:00:00+00:00",
+      "selection": "SS Lazio",
+      "opponent": "ACF Fiorentina",
+      "outcome_index": 0,
+      "best_bid": 0.46,
+      "best_ask": 0.48,
+      "best_ask_size": 2601.44,
+      "spread": 0.019999999999999962,
+      "fair_probability": 0.46604458792136283,
+      "conservative_probability": 0.4510445879213628,
+      "gross_edge": -0.013955412078637153,
+      "net_edge": -0.028955412078637166,
+      "expected_roi": -0.060323775163827434,
+      "bookmaker_count": 20,
+      "match_score": 0.8310897435897436,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_italy_serie_a",
+      "odds_api_event_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616400",
+      "polymarket_market_id": "8036350",
+      "polymarket_token_id": "1353151613625078690402276431129272991191720679197699956896833981450352067072",
+      "bookmaker_details": [
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "SS Lazio",
+          "raw_probability": 0.4854368932038835,
+          "fair_probability": 0.46799254635501175,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5,
+          "fair_probability": 0.45859872611464975,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "marathonbet",
+          "title": "Marathon Bet",
+          "selection": "SS Lazio",
+          "raw_probability": 0.47846889952153115,
+          "fair_probability": 0.45740561471442404,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "SS Lazio",
+          "raw_probability": 0.46511627906976744,
+          "fair_probability": 0.45795199447418405,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5208333333333334,
+          "fair_probability": 0.4728608675041479,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5154639175257733,
+          "fair_probability": 0.4753561362078159,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5235602094240838,
+          "fair_probability": 0.47530583608371707,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "sport888",
+          "title": "888sport",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5,
+          "fair_probability": 0.45859872611464975,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5,
+          "fair_probability": 0.47291361639824303,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_fr",
+          "title": "Unibet (FR)",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5434782608695652,
+          "fair_probability": 0.47936085219707053,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "nordicbet",
+          "title": "Nordic Bet",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5050505050505051,
+          "fair_probability": 0.4776200873362446,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betsson",
+          "title": "Betsson",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5050505050505051,
+          "fair_probability": 0.47921020393456804,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "Torino FC vs. Venezia FC",
+      "kickoff_utc": "2027-01-02T14:00:00+00:00",
+      "selection": "Draw",
+      "opponent": "Torino FC",
+      "outcome_index": 0,
+      "best_bid": 0.29,
+      "best_ask": 0.31,
+      "best_ask_size": 1181.0,
+      "spread": 0.020000000000000018,
+      "fair_probability": 0.2863530802295571,
+      "conservative_probability": 0.27135308022955706,
+      "gross_edge": -0.02364691977044292,
+      "net_edge": -0.038646919770442933,
+      "expected_roi": -0.12466748313046108,
+      "bookmaker_count": 20,
+      "match_score": 1.0,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_italy_serie_a",
+      "odds_api_event_id": "cfbcaad691a9bb0dd489b71b3e36af54",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616401",
+      "polymarket_market_id": "8036352",
+      "polymarket_token_id": "1242014656882321267791904286126674495170382486165123408155272154070703407360",
+      "bookmaker_details": [
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "Draw",
+          "raw_probability": 0.3058103975535168,
+          "fair_probability": 0.2953903184101232,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "Draw",
+          "raw_probability": 0.3225806451612903,
+          "fair_probability": 0.2960526315789474,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "marathonbet",
+          "title": "Marathon Bet",
+          "selection": "Draw",
+          "raw_probability": 0.3048780487804878,
+          "fair_probability": 0.29135645118671993,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "Draw",
+          "raw_probability": 0.2958579881656805,
+          "fair_probability": 0.2913657219380475,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.30303030303030304,
+          "fair_probability": 0.27648360914936226,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "Draw",
+          "raw_probability": 0.29850746268656714,
+          "fair_probability": 0.2775178026449644,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.30959752321981426,
+          "fair_probability": 0.2810277537783188,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "sport888",
+          "title": "888sport",
+          "selection": "Draw",
+          "raw_probability": 0.3225806451612903,
+          "fair_probability": 0.2960526315789474,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "Draw",
+          "raw_probability": 0.30303030303030304,
+          "fair_probability": 0.2858844550327576,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_fr",
+          "title": "Unibet (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.3125,
+          "fair_probability": 0.2783008539522662,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "nordicbet",
+          "title": "Nordic Bet",
+          "selection": "Draw",
+          "raw_probability": 0.30303030303030304,
+          "fair_probability": 0.2868217054263566,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betsson",
+          "title": "Betsson",
+          "selection": "Draw",
+          "raw_probability": 0.30303030303030304,
+          "fair_probability": 0.2868217054263566,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid",
+      "kickoff_utc": "2027-01-02T13:00:00+00:00",
+      "selection": "Club Atlético de Madrid",
+      "opponent": "Rayo Vallecano de Madrid",
+      "outcome_index": 0,
+      "best_bid": 0.55,
+      "best_ask": 0.57,
+      "best_ask_size": 2094.859122,
+      "spread": 0.019999999999999907,
+      "fair_probability": 0.5424657534246575,
+      "conservative_probability": 0.5274657534246575,
+      "gross_edge": -0.027534246575342425,
+      "net_edge": -0.04253424657534244,
+      "expected_roi": -0.07462148521989902,
+      "bookmaker_count": 17,
+      "match_score": 0.8495215311004785,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_spain_la_liga",
+      "odds_api_event_id": "ff08e916069f446df13d7d0f27d89022",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616149",
+      "polymarket_market_id": "8034637",
+      "polymarket_token_id": "1216865871593103675426774088769977941934916585698119213950387602261129822720",
+      "bookmaker_details": [
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5494505494505494,
+          "fair_probability": 0.5412302017156073,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_nl",
+          "title": "Unibet (NL)",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5681818181818182,
+          "fair_probability": 0.5494391665926781,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5714285714285714,
+          "fair_probability": 0.5309734513274337,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "pmu_fr",
+          "title": "PMU (FR)",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.6060606060606061,
+          "fair_probability": 0.5383157324668292,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5882352941176471,
+          "fair_probability": 0.5357453470168725,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5813953488372093,
+          "fair_probability": 0.539096568023701,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_se",
+          "title": "Unibet (SE)",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5681818181818182,
+          "fair_probability": 0.5494391665926781,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5988023952095809,
+          "fair_probability": 0.5640733295328394,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5988023952095809,
+          "fair_probability": 0.5432826920638403,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5649717514124294,
+          "fair_probability": 0.5438213571248599,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betfair_ex_eu",
+          "title": "Betfair",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5681818181818182,
+          "fair_probability": 0.5568130375735627,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "coolbet",
+          "title": "Coolbet",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5714285714285714,
+          "fair_probability": 0.5424657534246575,
+          "outcome_count": 3
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "Torino FC vs. Venezia FC",
+      "kickoff_utc": "2027-01-02T14:00:00+00:00",
+      "selection": "Venezia FC",
+      "opponent": "Torino FC",
+      "outcome_index": 0,
+      "best_bid": 0.28,
+      "best_ask": 0.29,
+      "best_ask_size": 601.0,
+      "spread": 0.009999999999999953,
+      "fair_probability": 0.29398112916498365,
+      "conservative_probability": 0.27898112916498363,
+      "gross_edge": 0.0039811291649836655,
+      "net_edge": -0.011018870835016348,
+      "expected_roi": -0.03799610632764258,
+      "bookmaker_count": 20,
+      "match_score": 1.0,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_italy_serie_a",
+      "odds_api_event_id": "cfbcaad691a9bb0dd489b71b3e36af54",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616401",
+      "polymarket_market_id": "8036353",
+      "polymarket_token_id": "1242014656882321267791904286126674495170382486165123408155272154070703407616",
+      "bookmaker_details": [
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3021148036253776,
+          "fair_probability": 0.2918206468885507,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3225806451612903,
+          "fair_probability": 0.2960526315789474,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "marathonbet",
+          "title": "Marathon Bet",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3067484662576687,
+          "fair_probability": 0.293143914077436,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "Venezia FC",
+          "raw_probability": 0.2976190476190476,
+          "fair_probability": 0.29310004171148824,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3278688524590164,
+          "fair_probability": 0.29914620006324444,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3225806451612903,
+          "fair_probability": 0.29989827060020346,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3225806451612903,
+          "fair_probability": 0.29281278861418375,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "sport888",
+          "title": "888sport",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3225806451612903,
+          "fair_probability": 0.2960526315789474,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3125,
+          "fair_probability": 0.2948183442525313,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_fr",
+          "title": "Unibet (FR)",
+          "selection": "Venezia FC",
+          "raw_probability": 0.3225806451612903,
+          "fair_probability": 0.28727830085395223,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "nordicbet",
+          "title": "Nordic Bet",
+          "selection": "Venezia FC",
+          "raw_probability": 0.30303030303030304,
+          "fair_probability": 0.2868217054263566,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betsson",
+          "title": "Betsson",
+          "selection": "Venezia FC",
+          "raw_probability": 0.30303030303030304,
+          "fair_probability": 0.2868217054263566,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "ACF Fiorentina vs. SS Lazio",
+      "kickoff_utc": "2027-01-02T14:00:00+00:00",
+      "selection": "ACF Fiorentina",
+      "opponent": "SS Lazio",
+      "outcome_index": 0,
+      "best_bid": 0.27,
+      "best_ask": 0.28,
+      "best_ask_size": 603.0,
+      "spread": 0.010000000000000009,
+      "fair_probability": 0.2831692090598044,
+      "conservative_probability": 0.2681692090598044,
+      "gross_edge": 0.00316920905980439,
+      "net_edge": -0.011830790940195623,
+      "expected_roi": -0.042252824786412936,
+      "bookmaker_count": 20,
+      "match_score": 0.8310897435897436,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_italy_serie_a",
+      "odds_api_event_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616400",
+      "polymarket_market_id": "8036348",
+      "polymarket_token_id": "1353151613625078690402276431129272991191720679197699956896833981450352066560",
+      "bookmaker_details": [
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.29673590504451036,
+          "fair_probability": 0.28607259510128313,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.3125,
+          "fair_probability": 0.2866242038216561,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "marathonbet",
+          "title": "Marathon Bet",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.30303030303030304,
+          "fair_probability": 0.2896902226524685,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.29411764705882354,
+          "fair_probability": 0.2895872906233811,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.31746031746031744,
+          "fair_probability": 0.28821995733586153,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.3125,
+          "fair_probability": 0.2881846575759884,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.3076923076923077,
+          "fair_probability": 0.2793335836676614,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "sport888",
+          "title": "888sport",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.3125,
+          "fair_probability": 0.2866242038216561,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.29411764705882354,
+          "fair_probability": 0.2781844802342606,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_fr",
+          "title": "Unibet (FR)",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.3125,
+          "fair_probability": 0.2756324900133156,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "nordicbet",
+          "title": "Nordic Bet",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.2857142857142857,
+          "fair_probability": 0.2701965065502183,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betsson",
+          "title": "Betsson",
+          "selection": "ACF Fiorentina",
+          "raw_probability": 0.2857142857142857,
+          "fair_probability": 0.2710960582258413,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid",
+      "kickoff_utc": "2027-01-02T13:00:00+00:00",
+      "selection": "Rayo Vallecano de Madrid",
+      "opponent": "Club Atlético de Madrid",
+      "outcome_index": 0,
+      "best_bid": 0.19,
+      "best_ask": 0.21,
+      "best_ask_size": 2096.0,
+      "spread": 0.01999999999999999,
+      "fair_probability": 0.21126640676869649,
+      "conservative_probability": 0.1962664067686965,
+      "gross_edge": 0.001266406768696493,
+      "net_edge": -0.013733593231303493,
+      "expected_roi": -0.06539806300620711,
+      "bookmaker_count": 17,
+      "match_score": 0.8495215311004785,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_spain_la_liga",
+      "odds_api_event_id": "ff08e916069f446df13d7d0f27d89022",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616149",
+      "polymarket_market_id": "8034635",
+      "polymarket_token_id": "1216865871593103675426774088769977941934916585698119213950387602261129822208",
+      "bookmaker_details": [
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.22123893805309736,
+          "fair_probability": 0.21792897502708086,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_nl",
+          "title": "Unibet (NL)",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.2127659574468085,
+          "fair_probability": 0.2057474325964071,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.23809523809523808,
+          "fair_probability": 0.22123893805309736,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "pmu_fr",
+          "title": "PMU (FR)",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.23809523809523808,
+          "fair_probability": 0.21148118061196858,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.25,
+          "fair_probability": 0.22769177248217082,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.24390243902439027,
+          "fair_probability": 0.2261575846343331,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_se",
+          "title": "Unibet (SE)",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.2127659574468085,
+          "fair_probability": 0.2057474325964071,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.2127659574468085,
+          "fair_probability": 0.20042605538720035,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.23529411764705882,
+          "fair_probability": 0.21347814017567368,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.2188183807439825,
+          "fair_probability": 0.21062665254070068,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betfair_ex_eu",
+          "title": "Betfair",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.20833333333333334,
+          "fair_probability": 0.20416478044363964,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "coolbet",
+          "title": "Coolbet",
+          "selection": "Rayo Vallecano de Madrid",
+          "raw_probability": 0.2222222222222222,
+          "fair_probability": 0.21095890410958903,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "Torino FC vs. Venezia FC",
+      "kickoff_utc": "2027-01-02T14:00:00+00:00",
+      "selection": "Torino FC",
+      "opponent": "Venezia FC",
+      "outcome_index": 0,
+      "best_bid": 0.41,
+      "best_ask": 0.42,
+      "best_ask_size": 601.0,
+      "spread": 0.010000000000000009,
+      "fair_probability": 0.41551693554315416,
+      "conservative_probability": 0.40051693554315415,
+      "gross_edge": -0.00448306445684582,
+      "net_edge": -0.019483064456845833,
+      "expected_roi": -0.0463882487067758,
+      "bookmaker_count": 20,
+      "match_score": 1.0,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_italy_serie_a",
+      "odds_api_event_id": "cfbcaad691a9bb0dd489b71b3e36af54",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616401",
+      "polymarket_market_id": "8036351",
+      "polymarket_token_id": "1242014656882321267791904286126674495170382486165123408155272154070703407104",
+      "bookmaker_details": [
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "Torino FC",
+          "raw_probability": 0.4273504273504274,
+          "fair_probability": 0.41278903470132605,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "Torino FC",
+          "raw_probability": 0.4444444444444444,
+          "fair_probability": 0.4078947368421053,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "marathonbet",
+          "title": "Marathon Bet",
+          "selection": "Torino FC",
+          "raw_probability": 0.4347826086956522,
+          "fair_probability": 0.4154996347358441,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "Torino FC",
+          "raw_probability": 0.42194092827004215,
+          "fair_probability": 0.41553423635046427,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "Torino FC",
+          "raw_probability": 0.46511627906976744,
+          "fair_probability": 0.42437019078739324,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "Torino FC",
+          "raw_probability": 0.45454545454545453,
+          "fair_probability": 0.42258392675483214,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "Torino FC",
+          "raw_probability": 0.4694835680751174,
+          "fair_probability": 0.42615945760749746,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "sport888",
+          "title": "888sport",
+          "selection": "Torino FC",
+          "raw_probability": 0.4444444444444444,
+          "fair_probability": 0.4078947368421053,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "Torino FC",
+          "raw_probability": 0.4444444444444444,
+          "fair_probability": 0.41929720071471116,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_fr",
+          "title": "Unibet (FR)",
+          "selection": "Torino FC",
+          "raw_probability": 0.48780487804878053,
+          "fair_probability": 0.43442084519378144,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "nordicbet",
+          "title": "Nordic Bet",
+          "selection": "Torino FC",
+          "raw_probability": 0.4504504504504504,
+          "fair_probability": 0.4263565891472868,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betsson",
+          "title": "Betsson",
+          "selection": "Torino FC",
+          "raw_probability": 0.4504504504504504,
+          "fair_probability": 0.4263565891472868,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid",
+      "kickoff_utc": "2027-01-02T13:00:00+00:00",
+      "selection": "Draw",
+      "opponent": "Rayo Vallecano de Madrid",
+      "outcome_index": 0,
+      "best_bid": 0.23,
+      "best_ask": 0.25,
+      "best_ask_size": 2517.42,
+      "spread": 0.01999999999999999,
+      "fair_probability": 0.24481340081091474,
+      "conservative_probability": 0.22981340081091473,
+      "gross_edge": -0.005186599189085261,
+      "net_edge": -0.020186599189085275,
+      "expected_roi": -0.0807463967563411,
+      "bookmaker_count": 17,
+      "match_score": 0.8495215311004785,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_spain_la_liga",
+      "odds_api_event_id": "ff08e916069f446df13d7d0f27d89022",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616149",
+      "polymarket_market_id": "8034636",
+      "polymarket_token_id": "1216865871593103675426774088769977941934916585698119213950387602261129822464",
+      "bookmaker_details": [
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "Draw",
+          "raw_probability": 0.24449877750611249,
+          "fair_probability": 0.24084082325731185,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_nl",
+          "title": "Unibet (NL)",
+          "selection": "Draw",
+          "raw_probability": 0.2531645569620253,
+          "fair_probability": 0.24481340081091474,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "Draw",
+          "raw_probability": 0.26666666666666666,
+          "fair_probability": 0.24778761061946902,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "pmu_fr",
+          "title": "PMU (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.28169014084507044,
+          "fair_probability": 0.2502030869212023,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.2597402597402597,
+          "fair_probability": 0.23656288050095667,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "Draw",
+          "raw_probability": 0.2531645569620253,
+          "fair_probability": 0.23474584734196596,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_se",
+          "title": "Unibet (SE)",
+          "selection": "Draw",
+          "raw_probability": 0.2531645569620253,
+          "fair_probability": 0.24481340081091474,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "Draw",
+          "raw_probability": 0.25,
+          "fair_probability": 0.23550061507996042,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.2680965147453083,
+          "fair_probability": 0.2432391677604861,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "Draw",
+          "raw_probability": 0.25510204081632654,
+          "fair_probability": 0.2455519903344393,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betfair_ex_eu",
+          "title": "Betfair",
+          "selection": "Draw",
+          "raw_probability": 0.24390243902439027,
+          "fair_probability": 0.23902218198279765,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "coolbet",
+          "title": "Coolbet",
+          "selection": "Draw",
+          "raw_probability": 0.2597402597402597,
+          "fair_probability": 0.2465753424657534,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "ACF Fiorentina vs. SS Lazio",
+      "kickoff_utc": "2027-01-02T14:00:00+00:00",
+      "selection": "Draw",
+      "opponent": "ACF Fiorentina",
+      "outcome_index": 0,
+      "best_bid": 0.25,
+      "best_ask": 0.26,
+      "best_ask_size": 1529.04,
+      "spread": 0.010000000000000009,
+      "fair_probability": 0.2509385719765639,
+      "conservative_probability": 0.23593857197656387,
+      "gross_edge": -0.009061428023436124,
+      "net_edge": -0.024061428023436138,
+      "expected_roi": -0.09254395393629283,
+      "bookmaker_count": 20,
+      "match_score": 0.8310897435897436,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_italy_serie_a",
+      "odds_api_event_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616400",
+      "polymarket_market_id": "8036349",
+      "polymarket_token_id": "1353151613625078690402276431129272991191720679197699956896833981450352066816",
+      "bookmaker_details": [
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "Draw",
+          "raw_probability": 0.25510204081632654,
+          "fair_probability": 0.24593485854370514,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "Draw",
+          "raw_probability": 0.2777777777777778,
+          "fair_probability": 0.2547770700636943,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "marathonbet",
+          "title": "Marathon Bet",
+          "selection": "Draw",
+          "raw_probability": 0.2645502645502646,
+          "fair_probability": 0.25290416263310744,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "Draw",
+          "raw_probability": 0.25641025641025644,
+          "fair_probability": 0.2524607149024348,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.2631578947368421,
+          "fair_probability": 0.2389191751599905,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "Draw",
+          "raw_probability": 0.25641025641025644,
+          "fair_probability": 0.23645920621619562,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.27027027027027023,
+          "fair_probability": 0.24536058024862148,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "sport888",
+          "title": "888sport",
+          "selection": "Draw",
+          "raw_probability": 0.2777777777777778,
+          "fair_probability": 0.2547770700636943,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "Draw",
+          "raw_probability": 0.2631578947368421,
+          "fair_probability": 0.24890190336749632,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_fr",
+          "title": "Unibet (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.2777777777777778,
+          "fair_probability": 0.24500665778961384,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "nordicbet",
+          "title": "Nordic Bet",
+          "selection": "Draw",
+          "raw_probability": 0.26666666666666666,
+          "fair_probability": 0.2521834061135371,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betsson",
+          "title": "Betsson",
+          "selection": "Draw",
+          "raw_probability": 0.2631578947368421,
+          "fair_probability": 0.2496937378395907,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "ACF Fiorentina vs. SS Lazio",
+      "kickoff_utc": "2027-01-02T14:00:00+00:00",
+      "selection": "SS Lazio",
+      "opponent": "ACF Fiorentina",
+      "outcome_index": 0,
+      "best_bid": 0.46,
+      "best_ask": 0.48,
+      "best_ask_size": 2601.44,
+      "spread": 0.019999999999999962,
+      "fair_probability": 0.46604458792136283,
+      "conservative_probability": 0.4510445879213628,
+      "gross_edge": -0.013955412078637153,
+      "net_edge": -0.028955412078637166,
+      "expected_roi": -0.060323775163827434,
+      "bookmaker_count": 20,
+      "match_score": 0.8310897435897436,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_italy_serie_a",
+      "odds_api_event_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616400",
+      "polymarket_market_id": "8036350",
+      "polymarket_token_id": "1353151613625078690402276431129272991191720679197699956896833981450352067072",
+      "bookmaker_details": [
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "SS Lazio",
+          "raw_probability": 0.4854368932038835,
+          "fair_probability": 0.46799254635501175,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5,
+          "fair_probability": 0.45859872611464975,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "marathonbet",
+          "title": "Marathon Bet",
+          "selection": "SS Lazio",
+          "raw_probability": 0.47846889952153115,
+          "fair_probability": 0.45740561471442404,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "SS Lazio",
+          "raw_probability": 0.46511627906976744,
+          "fair_probability": 0.45795199447418405,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5208333333333334,
+          "fair_probability": 0.4728608675041479,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5154639175257733,
+          "fair_probability": 0.4753561362078159,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5235602094240838,
+          "fair_probability": 0.47530583608371707,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "sport888",
+          "title": "888sport",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5,
+          "fair_probability": 0.45859872611464975,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5,
+          "fair_probability": 0.47291361639824303,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_fr",
+          "title": "Unibet (FR)",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5434782608695652,
+          "fair_probability": 0.47936085219707053,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "nordicbet",
+          "title": "Nordic Bet",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5050505050505051,
+          "fair_probability": 0.4776200873362446,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betsson",
+          "title": "Betsson",
+          "selection": "SS Lazio",
+          "raw_probability": 0.5050505050505051,
+          "fair_probability": 0.47921020393456804,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "Torino FC vs. Venezia FC",
+      "kickoff_utc": "2027-01-02T14:00:00+00:00",
+      "selection": "Draw",
+      "opponent": "Torino FC",
+      "outcome_index": 0,
+      "best_bid": 0.29,
+      "best_ask": 0.31,
+      "best_ask_size": 1181.0,
+      "spread": 0.020000000000000018,
+      "fair_probability": 0.2863530802295571,
+      "conservative_probability": 0.27135308022955706,
+      "gross_edge": -0.02364691977044292,
+      "net_edge": -0.038646919770442933,
+      "expected_roi": -0.12466748313046108,
+      "bookmaker_count": 20,
+      "match_score": 1.0,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_italy_serie_a",
+      "odds_api_event_id": "cfbcaad691a9bb0dd489b71b3e36af54",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616401",
+      "polymarket_market_id": "8036352",
+      "polymarket_token_id": "1242014656882321267791904286126674495170382486165123408155272154070703407360",
+      "bookmaker_details": [
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "Draw",
+          "raw_probability": 0.3058103975535168,
+          "fair_probability": 0.2953903184101232,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "Draw",
+          "raw_probability": 0.3225806451612903,
+          "fair_probability": 0.2960526315789474,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "marathonbet",
+          "title": "Marathon Bet",
+          "selection": "Draw",
+          "raw_probability": 0.3048780487804878,
+          "fair_probability": 0.29135645118671993,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "Draw",
+          "raw_probability": 0.2958579881656805,
+          "fair_probability": 0.2913657219380475,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.30303030303030304,
+          "fair_probability": 0.27648360914936226,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "Draw",
+          "raw_probability": 0.29850746268656714,
+          "fair_probability": 0.2775178026449644,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.30959752321981426,
+          "fair_probability": 0.2810277537783188,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "sport888",
+          "title": "888sport",
+          "selection": "Draw",
+          "raw_probability": 0.3225806451612903,
+          "fair_probability": 0.2960526315789474,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "Draw",
+          "raw_probability": 0.30303030303030304,
+          "fair_probability": 0.2858844550327576,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_fr",
+          "title": "Unibet (FR)",
+          "selection": "Draw",
+          "raw_probability": 0.3125,
+          "fair_probability": 0.2783008539522662,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "nordicbet",
+          "title": "Nordic Bet",
+          "selection": "Draw",
+          "raw_probability": 0.30303030303030304,
+          "fair_probability": 0.2868217054263566,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betsson",
+          "title": "Betsson",
+          "selection": "Draw",
+          "raw_probability": 0.30303030303030304,
+          "fair_probability": 0.2868217054263566,
+          "outcome_count": 3
+        }
+      ]
+    },
+    {
+      "observed_at_utc": "2026-12-25T15:38:27+00:00",
+      "sport_name": "Fußball",
+      "decision": "SKIP",
+      "event_title": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid",
+      "kickoff_utc": "2027-01-02T13:00:00+00:00",
+      "selection": "Club Atlético de Madrid",
+      "opponent": "Rayo Vallecano de Madrid",
+      "outcome_index": 0,
+      "best_bid": 0.55,
+      "best_ask": 0.57,
+      "best_ask_size": 2094.859122,
+      "spread": 0.019999999999999907,
+      "fair_probability": 0.5424657534246575,
+      "conservative_probability": 0.5274657534246575,
+      "gross_edge": -0.027534246575342425,
+      "net_edge": -0.04253424657534244,
+      "expected_roi": -0.07462148521989902,
+      "bookmaker_count": 17,
+      "match_score": 0.8495215311004785,
+      "time_diff_hours": 0.0,
+      "odds_api_sport_key": "soccer_spain_la_liga",
+      "odds_api_event_id": "ff08e916069f446df13d7d0f27d89022",
+      "reasons": "Netto-Edge zu klein",
+      "polymarket_event_id": "1616149",
+      "polymarket_market_id": "8034637",
+      "polymarket_token_id": "1216865871593103675426774088769977941934916585698119213950387602261129822720",
+      "bookmaker_details": [
+        {
+          "bookmaker": "onexbet",
+          "title": "1xBet",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5494505494505494,
+          "fair_probability": 0.5412302017156073,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_nl",
+          "title": "Unibet (NL)",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5681818181818182,
+          "fair_probability": 0.5494391665926781,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "williamhill",
+          "title": "William Hill",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5714285714285714,
+          "fair_probability": 0.5309734513274337,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "pmu_fr",
+          "title": "PMU (FR)",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.6060606060606061,
+          "fair_probability": 0.5383157324668292,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_fr",
+          "title": "Winamax (FR)",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5882352941176471,
+          "fair_probability": 0.5357453470168725,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "winamax_de",
+          "title": "Winamax (DE)",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5813953488372093,
+          "fair_probability": 0.539096568023701,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "unibet_se",
+          "title": "Unibet (SE)",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5681818181818182,
+          "fair_probability": 0.5494391665926781,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "tipico_de",
+          "title": "Tipico",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5988023952095809,
+          "fair_probability": 0.5640733295328394,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betclic_fr",
+          "title": "Betclic (FR)",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5988023952095809,
+          "fair_probability": 0.5432826920638403,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "pinnacle",
+          "title": "Pinnacle",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5649717514124294,
+          "fair_probability": 0.5438213571248599,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "betfair_ex_eu",
+          "title": "Betfair",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5681818181818182,
+          "fair_probability": 0.5568130375735627,
+          "outcome_count": 3
+        },
+        {
+          "bookmaker": "coolbet",
+          "title": "Coolbet",
+          "selection": "Club Atlético de Madrid",
+          "raw_probability": 0.5714285714285714,
+          "fair_probability": 0.5424657534246575,
+          "outcome_count": 3
+        }
+      ]
+    }
+  ],
   "errors": [],
   "settings": {
     "min_net_edge": 0.03,
